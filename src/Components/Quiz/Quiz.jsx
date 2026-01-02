@@ -69,6 +69,7 @@ const Quiz = () => {
         <li ref={Option2} onClick={(e)=>{checkAns(e,2)}} >{question.option2}</li>
         <li ref={Option3} onClick={(e)=>{checkAns(e,3) }}>{question.option3}</li>
         <li ref={Option4} onClick={(e)=>{checkAns (e,4) }}  >{question.option4}</li>
+        <li ref={Option4} onClick={(e)=>{checkAns (e,4) }}  >{question.option4}</li>
       
       </ul>
       <button onClick={next}>Next</button>
